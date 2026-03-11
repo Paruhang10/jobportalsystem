@@ -3,7 +3,7 @@
 
     <a href="#" class="flex items-center gap-2 no-underline">
       <img src="logo.png" class="w-10 h-10 rounded-xl object-cover" alt="Logo">
-      <span class="text-white text-xl font-bold">WorkFusion</span>
+      <span class="text-white text-xl font-bold">Job Portal</span>
     </a>
 
     <ul class="flex items-center gap-2 list-none m-0 p-0">
